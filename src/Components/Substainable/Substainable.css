@@ -1,0 +1,51 @@
+.substain-section {
+  width: 100%;
+  padding: 3rem 2rem;
+  text-align: center;
+  background: #fff;
+}
+
+.substain-title {
+  font-size: 60px;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  letter-spacing: -1;
+}
+
+.substain-title2{
+  font-size: 70px;
+  font-weight: 700;
+  letter-spacing: -1;
+}
+
+.substain-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  margin: 4rem 5rem 0 5rem;
+  align-items: center;
+}
+
+.substain-card {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: white;
+}
+
+.image {
+  width: 240px;
+  height: auto;
+  object-fit: contain;
+}
+
+@media (max-width: 1024px) {
+  .substain-section{
+    display: none;
+  }
+}
+
+@media (max-width: 600px) {
+  .substain-section{
+    display: none;
+  }
+}
